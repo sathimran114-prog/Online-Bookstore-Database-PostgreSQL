@@ -124,10 +124,9 @@ Through this project, I strengthened my practical PostgreSQL and SQL skills, par
 
 **Fatima Imran**
 
-GitHub: Add your GitHub profile link.
+GitHub: https://github.com/sathimran114-prog
 
-LinkedIn: Add your LinkedIn profile link.
+LinkedIn: https://www.linkedin.com/in/fatima-imran-5a66b72a0
 
----
 
 ⭐ If you find this project interesting, feel free to explore the SQL queries!
